@@ -2,7 +2,7 @@
 
 _Note: Child endpoints marked ✅ should work in the prototype. Some params might not be available._
 
-This endpoint returns metadata for topics and indicators. (Note that structural metadata in CSVW and JSON-Stat formats can also be requested from the [data endpoint](https://github.com/ONSvisual/explore-local-statistics-app/wiki/Requesting-data))
+This endpoint returns metadata for topics and indicators. (Note that structural metadata in CSVW and JSON-Stat formats can also be requested from the [data endpoint](https://github.com/ONSdigital/explore-local-statistics-app/wiki/Requesting-data))
 
 ## Metadata for indicators
 
