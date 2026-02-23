@@ -40,7 +40,6 @@ The `{parameters}` ☑️ portion of the URL can include anything in the table b
 | [geoExtent](#geoExtent) | Define a geographic extent by GSS code (default is UK "K02000001") |
 | [geoCluster](#geoCluster) | Only return areas within a specific cluster (default is "all") |
 | [hasGeo](#hasGeo) | Filter for indicators that include a specific GSS code (default is "all") |
-| [groupByArea](#groupByArea) | Group the data returned for each individual area (default is "false") |
 | [dimension_{code}](#dimension_code) | Filter on specific non-time and non-geo dimensions in a dataset (default "all") |
 | [measure](#measure) | Filter which measures to include in a response (default "all") |
 | [includeNames](#includeNames) | Choose whether to include area names in responses (default "true") |
@@ -142,15 +141,6 @@ Example:
 [/api/v1/data.csv?hasGeo=E07000148](https://local-statistics-git-app-rebuild-ons-visual.vercel.app/api/v1/data.csv?hasGeo=E07000148) ✅
 
 _Note: This filter is sensitive to the [time](#time) filter, ensuring that the selected GSS code is present for the specific time period requested._
-
-### groupByArea
-
-Group the values returned within each indicator (dataset) by geographic area. This has the effect of reducing the response size for large data requests since it only returns area codes and names once per indicator.
-
-Example: 
-[/api/v1/data.cols.json?indicator=median-age&time=all&groupByArea=true](https://local-statistics-git-app-rebuild-ons-visual.vercel.app/api/v1/data.cols.json?indicator=median-age&time=all&groupByArea=true) ✅
-
-_Note: This parameter can only be used when the data format is set to `rows.json` or `cols.json`._
 
 ### dimension_{code}
 
