@@ -57,13 +57,13 @@ List codes of all parents for a specific geography.
 
 `/api/v1/geo/related/{code}/children?{parameters}` ✅
 
-List codes of all immediate children of a specific geography. By default, this will give the immediate children, but it is also possible to request children at a lower level/grouping using the `geoLevel` parameter (eg. [/api/v1/geo/related/E12000001/children?geoLevel=ltla](https://local-statistics-git-app-rebuild-ons-visual.vercel.app/api/v1/geo/related/E12000001/children?geoLevel=ltla)).
+List codes of all immediate children of a specific geography. By default, this will give the immediate children, but it is also possible to request children at a lower level/grouping using the `geoLevel` parameter (eg. [/api/v1/geo/related/E12000001/children?geoLevel=ltla](https://local-statistics-git-develop-ons-visual.vercel.app/api/v1/geo/related/E12000001/children?geoLevel=ltla)).
 
 ### List siblings
 
 `/api/v1/geo/related/{code}/siblings?{parameters}` ✅
 
-List codes of all siblings of a specific geography that share the same parent. By default, the siblings will be within the immediate parent, but a `parentLevel` parameter can also be defined to find siblings within a wider geographic area (eg. [/api/v1/geo/related/E06000001/siblings?parentLevel=rgn](https://local-statistics-git-app-rebuild-ons-visual.vercel.app/api/v1/geo/related/E06000001/siblings?parentLevel=rgn)).
+List codes of all siblings of a specific geography that share the same parent. By default, the siblings will be within the immediate parent, but a `parentLevel` parameter can also be defined to find siblings within a wider geographic area (eg. [/api/v1/geo/related/E06000001/siblings?parentLevel=rgn](https://local-statistics-git-develop-ons-visual.vercel.app/api/v1/geo/related/E06000001/siblings?parentLevel=rgn)).
 
 ### List similar areas
 
