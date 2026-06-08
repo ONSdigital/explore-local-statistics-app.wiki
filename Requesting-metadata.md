@@ -1,14 +1,12 @@
 **Parent endpoint: `/api/v1/metadata`**
 
-_Note: Child endpoints marked ✅ should work in the prototype. Some params might not be available._
-
 This endpoint returns metadata for topics and indicators. (Note that structural metadata in CSVW and JSON-Stat formats can also be requested from the [data endpoint](https://github.com/ONSdigital/explore-local-statistics-app/wiki/Requesting-data))
 
 ## Metadata for indicators
 
 ### Metadata for multiple indicators
 
-`/api/v1/metadata/indicators?{parameters}` ✅
+`/api/v1/metadata/indicators?{parameters}`
 
 Returns an array of indicators with their full metadata. The following parameters are available:
 
@@ -23,13 +21,13 @@ Returns an array of indicators with their full metadata. The following parameter
 
 ### Metadata for a single indicator
 
-`/api/v1/metadata/indicators/{indicator}?{parameters}` ✅
+`/api/v1/metadata/indicators/{indicator}?{parameters}`
 
 Returns metadata for an individual indicator. As above, the parameter `fullDims=true` can be used to include dimensions and their possible values.
 
 ### Possible values for a dimension
 
-`/api/v1/metadata/indicators/{indicator}/{dimension}` ✅
+`/api/v1/metadata/indicators/{indicator}/{dimension}`
 
 Returns all possible values for a specific dimension (eg. "areacd" or "period") of a specific indicator.
 
@@ -37,7 +35,7 @@ Returns all possible values for a specific dimension (eg. "areacd" or "period") 
 
 ### List full taxonomy
 
-`/api/v1/metadata/taxonomy?{parameters}` ✅
+`/api/v1/metadata/taxonomy?{parameters}`
 
 Returns a list of all indicators by topic and sub-topic.
 
