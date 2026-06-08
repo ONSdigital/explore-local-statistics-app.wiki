@@ -1,12 +1,10 @@
 **Parent endpoint: `/api/v1/geo`**
 
-_Note: Child endpoints marked ✅ should work in the prototype. For ☑️ some params are not yet available._
-
 ## Code lists
 
 ### List geographic areas
 
-`/api/v1/geo/list?{parameters}` ✅
+`/api/v1/geo/list?{parameters}`
 
 List names, codes and selected metadata for all geographies within datasets (ie. local authorities and larger geographies, such as regions and countries). Parameters can be added to filter the list or add additional metadata fields.
 
@@ -26,7 +24,7 @@ List names, codes and selected metadata for all geographies within datasets (ie.
 
 ### List geographies by level
 
-`/api/v1/geo/levels?{parameters}` ☑️
+`/api/v1/geo/levels?{parameters}`
 
 Lists the geography levels contained within the app (eg. "ltla") and their type prefixes (eg. "E06"). Optionally includes all the individual area codes within each level.
 
@@ -37,37 +35,37 @@ Lists the geography levels contained within the app (eg. "ltla") and their type 
 
 ## Area lookup
 
-`/api/v1/geo/lookup/{code}` ✅
+`/api/v1/geo/lookup/{code}`
 
 Returns a GeoJSON feature containing a boundary polgon and extended metadata for a specific area idenfied by its GSS code. Metadata includes names, codes, geography level, and parent and child areas. The geographic bounding box and centroid are also included.
 
 ## Related areas
 
-`/api/v1/geo/related/{code}` ✅
+`/api/v1/geo/related/{code}`
 
 Returns areas related to a specific area identified by its GSS code. Related areas include "parents", "childen", "siblings" and "similar" areas. These relations can also be requested individually using the requests below.
 
 ### List parents
 
-`/api/v1/geo/related/{code}/parents` ✅
+`/api/v1/geo/related/{code}/parents`
 
 List codes of all parents for a specific geography.
 
 ### List children
 
-`/api/v1/geo/related/{code}/children?{parameters}` ✅
+`/api/v1/geo/related/{code}/children?{parameters}`
 
-List codes of all immediate children of a specific geography. By default, this will give the immediate children, but it is also possible to request children at a lower level/grouping using the `geoLevel` parameter (eg. [/api/v1/geo/related/E12000001/children?geoLevel=ltla](https://local-statistics-git-develop-ons-visual.vercel.app/api/v1/geo/related/E12000001/children?geoLevel=ltla)).
+List codes of all immediate children of a specific geography. By default, this will give the immediate children, but it is also possible to request children at a lower level/grouping using the `geoLevel` parameter (eg. [/api/v1/geo/related/E12000001/children?geoLevel=ltla](https://www.ons.gov.uk/explore-local-statistics/api/v1/geo/related/E12000001/children?geoLevel=ltla)).
 
 ### List siblings
 
-`/api/v1/geo/related/{code}/siblings?{parameters}` ✅
+`/api/v1/geo/related/{code}/siblings?{parameters}`
 
-List codes of all siblings of a specific geography that share the same parent. By default, the siblings will be within the immediate parent, but a `parentLevel` parameter can also be defined to find siblings within a wider geographic area (eg. [/api/v1/geo/related/E06000001/siblings?parentLevel=rgn](https://local-statistics-git-develop-ons-visual.vercel.app/api/v1/geo/related/E06000001/siblings?parentLevel=rgn)).
+List codes of all siblings of a specific geography that share the same parent. By default, the siblings will be within the immediate parent, but a `parentLevel` parameter can also be defined to find siblings within a wider geographic area (eg. [/api/v1/geo/related/E06000001/siblings?parentLevel=rgn](https://www.ons.gov.uk/explore-local-statistics/api/v1/geo/related/E06000001/siblings?parentLevel=rgn)).
 
 ### List similar areas
 
-`/api/v1/geo/related/{code}/similar` ✅
+`/api/v1/geo/related/{code}/similar`
 
 Lists all statistically similar areas for a specific area (defined by GSS code). These include:
 
@@ -76,7 +74,7 @@ Lists all statistically similar areas for a specific area (defined by GSS code).
 
 ## Boundaries
 
-`/api/v1/geo/boundaries.{format}?{parameters}` ✅
+`/api/v1/geo/boundaries.{format}?{parameters}`
 
 Return generalised (low resolution) geographic boundaries in "geojson" or "topojson" format. Boundaries can be filtered using the following parameters:
 
@@ -90,7 +88,7 @@ Return generalised (low resolution) geographic boundaries in "geojson" or "topoj
 
 ### Name search
 
-`/api/v1/geo/search/{string}?{parameters}` ✅
+`/api/v1/geo/search/{string}?{parameters}`
 
 Takes a search string (eg. "norwich") and returns a list of areas that contain that string within their name. Parameters can also be used to refine the search result.
 
@@ -106,7 +104,7 @@ Takes a search string (eg. "norwich") and returns a list of areas that contain t
 
 ### Reverse lookup
 
-`/api/v1/geo/reverse?lng={longitude}&lat={latitude}&{parameters}` ✅
+`/api/v1/geo/reverse?lng={longitude}&lat={latitude}&{parameters}`
 
 Returns a list of areas that a specific geographic point (longitude/latitude) falls within, along with their metadata. The returned geographies can be filtered/modified using the following parameters:
 
@@ -119,7 +117,7 @@ Returns a list of areas that a specific geographic point (longitude/latitude) fa
 
 ### Postcode search
 
-`/api/v1/geo/postcodes/{code}?{parameters}` ✅
+`/api/v1/geo/postcodes/{code}?{parameters}`
 
 Returns metadata (longitude/latitude) for a postcode and a list of geographies that it falls within. Requires a complete postcode (eg. "PO14 5RR"), but is not sensitive to case or whitespace (eg. "po145rr" would return the same results as the previous example). The returned geographies can be filtered/modified using the following parameters:
 
@@ -132,7 +130,7 @@ Returns metadata (longitude/latitude) for a postcode and a list of geographies t
 
 ### Postcode autocomplete
 
-`/api/v1/geo/postcodes/{partial_code}/autocomplete` ✅
+`/api/v1/geo/postcodes/{partial_code}/autocomplete`
 
 Returns a list of postcodes with metadata (longitude/latitude) matching the search criteria. Any incomplete postcode is valid ("P", "PO", "PO14" etc) and case is not sensitive.
 
