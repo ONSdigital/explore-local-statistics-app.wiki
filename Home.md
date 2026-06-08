@@ -1,4 +1,6 @@
-These pages describe the design for the Explore Local Statistics (ELS) internal/private API that is currently in development.
+These pages describe the design for the Explore Local Statistics (ELS) internal/private API.
+
+**IMPORTANT NOTE: This API is not intended for use by non-ONS web applications. Its structure may change without notice, and it has a CORS policy that prevents cross-origin HTTP requests in web browsers.**
 
 The API is structured into the following endpoints:
 
