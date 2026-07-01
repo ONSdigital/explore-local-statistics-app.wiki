@@ -39,7 +39,7 @@ The above CSV file could be described by the following JSON:
 ```
 `373 characters`
 
-_Note: This example only includes a dataset title (in this case the "dc" in dc:title refers to the [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) vocabulary) and basic column descriptions. Both the dataset-level and column-level metadata can be extended allow for more meaningful processing and data linkage. This [CSVW primer](https://w3c.github.io/csvw/primer/) gives a sense of how to get more from the standard._
+_Note: This example only includes a dataset title (in this case the "dc" in dc:title refers to the [Dublin Core metadata standard](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)) and basic column descriptions. Both the dataset-level and column-level metadata can be extended allow for more meaningful processing and data linkage. This [CSVW primer](https://w3c.github.io/csvw/primer/) gives a sense of how to get more from the standard._
 
 ## JSON array
 
@@ -76,7 +76,7 @@ This format provides a less common but more space efficient way to store tabular
 
 ## JSON-Stat
 
-[JSON-Stat](https://json-stat.org) is a machine-readable format that is ideal for storing multi-dimensional "data cubes" along with their descriptive and structural metadata. Since it is both highly space-efficient* and contains all the necessary metadata to transform into other formats, it is being used as the internal data format behind Explore Local Statistics (ELS) API.
+[JSON-Stat](https://json-stat.org) is a machine-readable format that is ideal for storing multi-dimensional "data cubes" along with their descriptive and structural metadata. Since it is very space-efficient*, filterable by dimension, and contains all the necessary metadata to transform into other formats, it is being used as the internal data format behind Explore Local Statistics (ELS) API.
 
 ```json
 {
