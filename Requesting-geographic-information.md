@@ -11,6 +11,7 @@ List names, codes and selected metadata for all geographies within datasets (ie.
 | Parameter | Description |
 | --------- | ----------- |
 | geo | Provide a group (eg. "ltla") or a GSS code (eg. "K02000001") to filter the list (default "all") |
+| geoExtent | Returns only areas within a specific parent area (eg. "W92000004" for areas in Wales) (default "all") |
 | year | Filter geographies by year or "all" for no time filter (default "latest") |
 | indicator | Filter to only include geographies available for a specific indicator (default "all") |
 | asLookup | Returns a lookup keyed by GSS code instead of an array/list (default "false") |
