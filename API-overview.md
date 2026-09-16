@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).
+> **These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).**
 
 The Explore Local Statistics (ELS) API serves the statistical and geographic data and metadata that power the [ELS service](https://www.ons.gov.uk/explore-local-statistics) on the ONS website. This includes the ability to find, explore and visualise data covering geographic areas down to a local authority level, and to download this [data in multiple formats](Data-formats) including CSV, CSVW and XLSX.
 
