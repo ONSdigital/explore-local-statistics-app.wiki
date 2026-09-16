@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> **These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).**
+
 This page describes the data formats intended to be served from the [Data API](https://github.com/ONSdigital/explore-local-statistics-app/wiki/Requesting-data).
 
 ## CSV (comma-separated values)
