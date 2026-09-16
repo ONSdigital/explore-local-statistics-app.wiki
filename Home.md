@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).
+> **These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).**
 
 These pages describe the design for the Explore Local Statistics (ELS) internal/private API. Start with the [API overview](API-overview) page if you want a sense of how the API works and how the data is maintained.
 
