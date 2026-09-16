@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).
+> **These docs are out of date. Please view the [latest API docs here](https://github.com/ONSdigital/explore-local-statistics-app/blob/develop/docs/api/README.md).**
 
 **Parent endpoint: `/api/v1/data`**
 
